@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-google-genai
+langgraph
+langchain-chroma
+python-dotenv
+passlib
+bcrypt
+sqlalchemy
+streamlit-option-menu
+langchain-ollama
+langchain-huggingfacce
